@@ -1,0 +1,12 @@
+services:
+  # Backend Service
+  - type: web
+    name: mindspace-backend
+    env: python
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "uvicorn main:app --host 127.0.0.1 --port 8000"
+    envVars:
+      - key: AIzaSyCpQUN0fWLKRKJxmR1i2jotFJCajjXeCQ4
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.11.0

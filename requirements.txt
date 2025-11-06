@@ -1,0 +1,9 @@
+langchain
+llama-index
+haystack
+fastapi
+uvicorn
+pydantic
+requests
+python-dotenv
+autogpt

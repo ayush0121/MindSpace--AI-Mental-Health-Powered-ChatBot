@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindSpace - Your Mental Health Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="hero-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="url(#gradient1)"/>
+                            <path d="M20 12C20 12 15 15 15 20C15 25 18 27 20 28C22 27 25 25 25 20C25 15 20 12 20 12Z" fill="white" opacity="0.9"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="0" y1="0" x2="40" y2="40">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h1 class="app-title">MindSpace</h1>
+                </div>
+                <p class="hero-subtitle">Your safe space for mental wellness</p>
+            </div>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <!-- Chat Header -->
+            <div class="chat-header">
+                <div class="header-left">
+                    <div class="status-indicator"></div>
+                    <div class="header-info">
+                        <h2 class="header-title">AI Companion</h2>
+                        <p class="header-status">Online • Always here to listen</p>
+                    </div>
+                </div>
+                <div class="header-actions">
+                    <button class="icon-btn" id="clearChatBtn" title="Clear conversation">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Session Info Bar -->
+            <div class="session-bar">
+                <span class="session-label">Session ID:</span>
+                <code class="session-id" id="sessionId"></code>
+                <span class="session-divider">•</span>
+                <span id="status" class="session-status">Ready</span>
+            </div>
+
+            <!-- Chat Messages Area -->
+            <div class="chat-body">
+                <div id="chatArea" class="chat-messages" role="log" aria-live="polite" aria-atomic="false"></div>
+                
+                <!-- Typing Indicator -->
+                <div id="typingIndicator" class="typing-indicator hidden">
+                    <div class="typing-bubble">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="chat-input-container">
+                <div class="input-wrapper">
+                    <textarea 
+                        id="userInput" 
+                        class="chat-input" 
+                        placeholder="Share what's on your mind..." 
+                        rows="1"
+                        autocomplete="off"
+                        aria-label="Type your message"
+                    ></textarea>
+                    <button id="sendBtn" class="send-btn" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                        </svg>
+                    </button>
+                </div>
+                <div class="input-footer">
+                    <p class="disclaimer">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                        </svg>
+                        In crisis? Contact emergency services or call a helpline immediately.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="app-footer">
+            <div class="footer-links">
+                <a href="#" class="footer-link">Privacy</a>
+                <span>•</span>
+                <a href="#" class="footer-link">Terms</a>
+                <span>•</span>
+                <a href="#" class="footer-link">Resources</a>
+            </div>
+            <p class="footer-note">This is an AI assistant, not a replacement for professional help.</p>
+        </div>
+    </div>
+
+    <script src="chatbot.js"></script>
+</body>
+</html>
