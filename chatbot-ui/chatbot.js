@@ -2,8 +2,8 @@
 // MindSpace Chat Client
 // ===================================
 
-const API_URL = 'http://127.0.0.1:8000/chat';
-const CLEAR_SESSION_URL = 'http://127.0.0.1:8000/clear_session';
+const API_URL = 'https://mindspace-ai-mental-health-powered.onrender.com/';
+const CLEAR_SESSION_URL = 'https://mindspace-ai-mental-health-powered.onrender.com/clear_session';
 
 // Generate unique session ID
 function generateSessionId() {
